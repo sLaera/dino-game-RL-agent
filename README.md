@@ -7,6 +7,10 @@ The agent is trained using **Unity ML-Agents**.
 
 The main goal is to train a neural network to learn optimal behaviors, jumping over obstacles and collecting coins, to achieve the highest possible score in an endless runner scenario.
 
+## Demo
+
+![Demo](Demo.gif)
+
 ## Setup
 
 ### 1. Preliminary Operations
@@ -218,10 +222,6 @@ Several experiments were conducted varying:
 | IL only                 | Yes                | 3     | 200       | 5         | Learns demo but poor generalization |
 | IL + RL (sequential)    | Yes                | 5     | **9660**  | **40**    | Best performance                    |
 | IL + RL + extra sensors | Yes                | 5     | 1047      | -         | Did not outperform baseline         |
-
-## Demo
-
-![Demo](Demo.gif)
 
 ## References
 
